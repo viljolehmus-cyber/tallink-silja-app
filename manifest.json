@@ -1,0 +1,25 @@
+{
+  "name": "Tallink Silja - Harri Hylje Seikkailu",
+  "short_name": "Harri Hylje",
+  "description": "Tallink Silja risteilyappi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B1F4E",
+  "theme_color": "#0B1F4E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
